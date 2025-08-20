@@ -50,7 +50,7 @@ The ``Initialize`` method will be called once the pack is loaded by the mod, pas
 
 # 5. Creating a contract
 
-The ``developer resources`` include a ``ContractPrefab.cs`` class. Add this class to your project. Check out Creating a contract for further details.
+The ``developer resources`` include a ``ContractPrefab.cs`` class. Add this class to your project. Check out [Contract Prefab](https://github.com/LouiDev/DefaultHitmanContractPack/wiki/Contract-Prefab) for further details.
 Make sure to add the contract to the returned list in the ``Initialize`` method in your ``Main class``.
 
 # 6. Build the project
